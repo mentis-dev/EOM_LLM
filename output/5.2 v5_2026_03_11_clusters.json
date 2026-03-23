@@ -616,11 +616,11 @@
       }
     ],
     "level1_cluster_id": 0,
-    "level1_cluster_label": "Policymakers",
-    "level1_reasoning": "High influence on policy, governance, and regulation.",
+    "level1_cluster_label": "Governance",
+    "level1_reasoning": "High influence in policy making with substantial resource control.",
     "level2_cluster_id": 0,
-    "level2_cluster_label": "Governance Framework",
-    "level2_reasoning": "Key actors in policy-making and governance structures."
+    "level2_cluster_label": "Policy and Regulation",
+    "level2_reasoning": "Governance actors establish policies, regulations, and frameworks crucial for the age-friendly ecosystem."
   },
   {
     "stakeholder_id": "SH-002",
@@ -662,11 +662,11 @@
       }
     ],
     "level1_cluster_id": 0,
-    "level1_cluster_label": "Policymakers",
-    "level1_reasoning": "Key role in setting overall aging policy priorities.",
+    "level1_cluster_label": "Governance",
+    "level1_reasoning": "Sets policy priorities, critically shaping age-friendly initiatives.",
     "level2_cluster_id": 0,
-    "level2_cluster_label": "Governance Framework",
-    "level2_reasoning": "Key actors in policy-making and governance structures."
+    "level2_cluster_label": "Policy and Regulation",
+    "level2_reasoning": "Governance actors establish policies, regulations, and frameworks crucial for the age-friendly ecosystem."
   },
   {
     "stakeholder_id": "SH-003",
@@ -747,11 +747,11 @@
       }
     ],
     "level1_cluster_id": 0,
-    "level1_cluster_label": "Policymakers",
-    "level1_reasoning": "Provides global framework influencing local policies.",
+    "level1_cluster_label": "Governance",
+    "level1_reasoning": "Provides global frameworks utilized in local policy adaptations.",
     "level2_cluster_id": 0,
-    "level2_cluster_label": "Governance Framework",
-    "level2_reasoning": "Key actors in policy-making and governance structures."
+    "level2_cluster_label": "Policy and Regulation",
+    "level2_reasoning": "Governance actors establish policies, regulations, and frameworks crucial for the age-friendly ecosystem."
   },
   {
     "stakeholder_id": "SH-004",
@@ -1174,10 +1174,10 @@
     ],
     "level1_cluster_id": 1,
     "level1_cluster_label": "Healthcare Providers",
-    "level1_reasoning": "Operates healthcare services crucial for older adults.",
+    "level1_reasoning": "Primary public health service operator with a role in chronic-care pathways.",
     "level2_cluster_id": 1,
-    "level2_cluster_label": "Service Delivery",
-    "level2_reasoning": "Directly involved in the provision of healthcare services."
+    "level2_cluster_label": "Health and Care Services",
+    "level2_reasoning": "Healthcare and community care providers are integral for delivering direct services to beneficiaries."
   },
   {
     "stakeholder_id": "SH-005",
@@ -1418,11 +1418,11 @@
       }
     ],
     "level1_cluster_id": 0,
-    "level1_cluster_label": "Policymakers",
-    "level1_reasoning": "Central role in health policy and implementation.",
+    "level1_cluster_label": "Governance",
+    "level1_reasoning": "Coordinates health policy and community support integration.",
     "level2_cluster_id": 0,
-    "level2_cluster_label": "Governance Framework",
-    "level2_reasoning": "Key actors in policy-making and governance structures."
+    "level2_cluster_label": "Policy and Regulation",
+    "level2_reasoning": "Governance actors establish policies, regulations, and frameworks crucial for the age-friendly ecosystem."
   },
   {
     "stakeholder_id": "SH-006",
@@ -1750,11 +1750,11 @@
       }
     ],
     "level1_cluster_id": 0,
-    "level1_cluster_label": "Policymakers",
-    "level1_reasoning": "Major role in welfare policies and community support.",
+    "level1_cluster_label": "Governance",
+    "level1_reasoning": "Leads in providing community and mental health services.",
     "level2_cluster_id": 0,
-    "level2_cluster_label": "Governance Framework",
-    "level2_reasoning": "Key actors in policy-making and governance structures."
+    "level2_cluster_label": "Policy and Regulation",
+    "level2_reasoning": "Governance actors establish policies, regulations, and frameworks crucial for the age-friendly ecosystem."
   },
   {
     "stakeholder_id": "SH-007",
@@ -1928,11 +1928,11 @@
       }
     ],
     "level1_cluster_id": 0,
-    "level1_cluster_label": "Policymakers",
-    "level1_reasoning": "Responsible for preventive care and elderly health centers.",
+    "level1_cluster_label": "Governance",
+    "level1_reasoning": "Promotes preventive care and service improvements for older adults.",
     "level2_cluster_id": 0,
-    "level2_cluster_label": "Governance Framework",
-    "level2_reasoning": "Key actors in policy-making and governance structures."
+    "level2_cluster_label": "Policy and Regulation",
+    "level2_reasoning": "Governance actors establish policies, regulations, and frameworks crucial for the age-friendly ecosystem."
   },
   {
     "stakeholder_id": "SH-008",
@@ -2859,11 +2859,11 @@
       }
     ],
     "level1_cluster_id": 2,
-    "level1_cluster_label": "End Users",
-    "level1_reasoning": "Primary population affected by policies and services.",
+    "level1_cluster_label": "Beneficiaries",
+    "level1_reasoning": "Primary target of age-friendly policies and initiatives.",
     "level2_cluster_id": 2,
-    "level2_cluster_label": "Community Stakeholders",
-    "level2_reasoning": "Primary users and recipients of healthcare and policy impacts."
+    "level2_cluster_label": "Stakeholders and End-Users",
+    "level2_reasoning": "Ultimate recipients and stakeholders of age-friendly policies and initiatives, essential for targeted actions."
   },
   {
     "stakeholder_id": "SH-009",
@@ -3095,11 +3095,11 @@
       }
     ],
     "level1_cluster_id": 2,
-    "level1_cluster_label": "End Users",
-    "level1_reasoning": "Informal support role within the elderly care system.",
+    "level1_cluster_label": "Beneficiaries",
+    "level1_reasoning": "Provide informal support, affected by service gaps in care.",
     "level2_cluster_id": 2,
-    "level2_cluster_label": "Community Stakeholders",
-    "level2_reasoning": "Primary users and recipients of healthcare and policy impacts."
+    "level2_cluster_label": "Stakeholders and End-Users",
+    "level2_reasoning": "Ultimate recipients and stakeholders of age-friendly policies and initiatives, essential for targeted actions."
   },
   {
     "stakeholder_id": "SH-010",
@@ -3218,12 +3218,12 @@
         ]
       }
     ],
-    "level1_cluster_id": 3,
-    "level1_cluster_label": "Community Services",
-    "level1_reasoning": "Provide localized social engagement and support services.",
-    "level2_cluster_id": 2,
-    "level2_cluster_label": "Community Stakeholders",
-    "level2_reasoning": "Provide direct support and engage with end users at the community level."
+    "level1_cluster_id": 1,
+    "level1_cluster_label": "Healthcare Providers",
+    "level1_reasoning": "District hubs for social engagement and outreach support.",
+    "level2_cluster_id": 1,
+    "level2_cluster_label": "Health and Care Services",
+    "level2_reasoning": "Healthcare and community care providers are integral for delivering direct services to beneficiaries."
   },
   {
     "stakeholder_id": "SH-013",
@@ -3267,11 +3267,11 @@
     "related_themes": [],
     "related_theme_clusters": [],
     "level1_cluster_id": 0,
-    "level1_cluster_label": "Policymakers",
+    "level1_cluster_label": "Governance",
     "level1_reasoning": "Promotes guidelines for elderly policy direction.",
     "level2_cluster_id": 0,
-    "level2_cluster_label": "Governance Framework",
-    "level2_reasoning": "Key actors in policy-making and governance structures."
+    "level2_cluster_label": "Policy and Regulation",
+    "level2_reasoning": "Governance actors establish policies, regulations, and frameworks crucial for the age-friendly ecosystem."
   },
   {
     "stakeholder_id": "SH-014",
@@ -3325,12 +3325,12 @@
         ]
       }
     ],
-    "level1_cluster_id": 4,
-    "level1_cluster_label": "Data and Analytics",
-    "level1_reasoning": "Produces data critical for planning age-friendly measures.",
+    "level1_cluster_id": 3,
+    "level1_cluster_label": "Data Providers",
+    "level1_reasoning": "Produces demographic statistics for planning purposes.",
     "level2_cluster_id": 0,
-    "level2_cluster_label": "Governance Framework",
-    "level2_reasoning": "Provide data and tools crucial for informed governance and policy-making."
+    "level2_cluster_label": "Policy and Regulation",
+    "level2_reasoning": "Provides essential demographic data that underpins policy-making and governance."
   },
   {
     "stakeholder_id": "SH-015",
@@ -3402,12 +3402,12 @@
         ]
       }
     ],
-    "level1_cluster_id": 5,
+    "level1_cluster_id": 4,
     "level1_cluster_label": "Philanthropy",
-    "level1_reasoning": "Funds age-friendly projects and initiatives.",
-    "level2_cluster_id": 0,
-    "level2_cluster_label": "Governance Framework",
-    "level2_reasoning": "Supports policy-driven initiatives and strategic funding for age-friendly initiatives."
+    "level1_reasoning": "Major funder supporting age-friendly initiatives and projects.",
+    "level2_cluster_id": 1,
+    "level2_cluster_label": "Health and Care Services",
+    "level2_reasoning": "Supports health and age-friendly initiatives financially, enabling service provision."
   },
   {
     "stakeholder_id": "SH-016",
@@ -3567,12 +3567,12 @@
         ]
       }
     ],
-    "level1_cluster_id": 3,
-    "level1_cluster_label": "Community Services",
-    "level1_reasoning": "Coordinates NGOs and advises on age-friendly initiatives.",
-    "level2_cluster_id": 2,
-    "level2_cluster_label": "Community Stakeholders",
-    "level2_reasoning": "Provide direct support and engage with end users at the community level."
+    "level1_cluster_id": 5,
+    "level1_cluster_label": "Non-Governmental Organizations",
+    "level1_reasoning": "Coordinates social service agencies and advises on policy.",
+    "level2_cluster_id": 1,
+    "level2_cluster_label": "Health and Care Services",
+    "level2_reasoning": "NGOs are critical in delivering healthcare services and community support, aligning with service provision."
   },
   {
     "stakeholder_id": "SH-018",
@@ -3788,12 +3788,12 @@
         ]
       }
     ],
-    "level1_cluster_id": 6,
-    "level1_cluster_label": "Local Governance",
-    "level1_reasoning": "Involved in local resource allocation and minor projects.",
+    "level1_cluster_id": 0,
+    "level1_cluster_label": "Governance",
+    "level1_reasoning": "Engage in district planning and support age-friendly initiatives.",
     "level2_cluster_id": 0,
-    "level2_cluster_label": "Governance Framework",
-    "level2_reasoning": "Responsible for local-level policy implementation and resource allocation."
+    "level2_cluster_label": "Policy and Regulation",
+    "level2_reasoning": "Governance actors establish policies, regulations, and frameworks crucial for the age-friendly ecosystem."
   },
   {
     "stakeholder_id": "SH-020",
@@ -3888,11 +3888,11 @@
       }
     ],
     "level1_cluster_id": 0,
-    "level1_cluster_label": "Policymakers",
-    "level1_reasoning": "Responsible for welfare and employment-related policy.",
+    "level1_cluster_label": "Governance",
+    "level1_reasoning": "Oversees welfare policies impacting older adults and caregivers.",
     "level2_cluster_id": 0,
-    "level2_cluster_label": "Governance Framework",
-    "level2_reasoning": "Key actors in policy-making and governance structures."
+    "level2_cluster_label": "Policy and Regulation",
+    "level2_reasoning": "Governance actors establish policies, regulations, and frameworks crucial for the age-friendly ecosystem."
   },
   {
     "stakeholder_id": "SH-024",
@@ -4019,12 +4019,12 @@
         ]
       }
     ],
-    "level1_cluster_id": 7,
-    "level1_cluster_label": "Housing",
-    "level1_reasoning": "Leads development of special housing for older adults.",
-    "level2_cluster_id": 1,
-    "level2_cluster_label": "Service Delivery",
-    "level2_reasoning": "Involved in providing age-appropriate and support housing services."
+    "level1_cluster_id": 0,
+    "level1_cluster_label": "Governance",
+    "level1_reasoning": "Leads in developing special housing and barrier-free design.",
+    "level2_cluster_id": 0,
+    "level2_cluster_label": "Policy and Regulation",
+    "level2_reasoning": "Governance actors establish policies, regulations, and frameworks crucial for the age-friendly ecosystem."
   },
   {
     "stakeholder_id": "SH-025",
@@ -4102,12 +4102,12 @@
         ]
       }
     ],
-    "level1_cluster_id": 7,
-    "level1_cluster_label": "Housing",
-    "level1_reasoning": "Develops age-friendly housing and resources.",
+    "level1_cluster_id": 1,
+    "level1_cluster_label": "Healthcare Providers",
+    "level1_reasoning": "Develops senior housing and promotes home safety modifications.",
     "level2_cluster_id": 1,
-    "level2_cluster_label": "Service Delivery",
-    "level2_reasoning": "Involved in providing age-appropriate and support housing services."
+    "level2_cluster_label": "Health and Care Services",
+    "level2_reasoning": "Healthcare and community care providers are integral for delivering direct services to beneficiaries."
   },
   {
     "stakeholder_id": "SH-026",
@@ -4229,12 +4229,12 @@
         ]
       }
     ],
-    "level1_cluster_id": 8,
-    "level1_cluster_label": "Transport",
-    "level1_reasoning": "Provides rail transport and related age-friendly measures.",
-    "level2_cluster_id": 1,
-    "level2_cluster_label": "Service Delivery",
-    "level2_reasoning": "Ensure accessible and age-friendly transport services."
+    "level1_cluster_id": 6,
+    "level1_cluster_label": "Transportation",
+    "level1_reasoning": "Key provider of rail services affecting elderly transportation.",
+    "level2_cluster_id": 2,
+    "level2_cluster_label": "Stakeholders and End-Users",
+    "level2_reasoning": "Transport services support mobility for older adults, integrating them with the ecosystem’s target group."
   },
   {
     "stakeholder_id": "SH-027",
@@ -4315,12 +4315,12 @@
         ]
       }
     ],
-    "level1_cluster_id": 8,
-    "level1_cluster_label": "Transport",
+    "level1_cluster_id": 6,
+    "level1_cluster_label": "Transportation",
     "level1_reasoning": "Provide bus services with varying age-friendly measures.",
-    "level2_cluster_id": 1,
-    "level2_cluster_label": "Service Delivery",
-    "level2_reasoning": "Ensure accessible and age-friendly transport services."
+    "level2_cluster_id": 2,
+    "level2_cluster_label": "Stakeholders and End-Users",
+    "level2_reasoning": "Transport services support mobility for older adults, integrating them with the ecosystem’s target group."
   },
   {
     "stakeholder_id": "SH-028",
@@ -4390,12 +4390,12 @@
         ]
       }
     ],
-    "level1_cluster_id": 8,
-    "level1_cluster_label": "Transport",
-    "level1_reasoning": "Role in age-friendly transport for older adults.",
-    "level2_cluster_id": 1,
-    "level2_cluster_label": "Service Delivery",
-    "level2_reasoning": "Ensure accessible and age-friendly transport services."
+    "level1_cluster_id": 6,
+    "level1_cluster_label": "Transportation",
+    "level1_reasoning": "Propose schemes for improving accessibility for older passengers.",
+    "level2_cluster_id": 2,
+    "level2_cluster_label": "Stakeholders and End-Users",
+    "level2_reasoning": "Transport services support mobility for older adults, integrating them with the ecosystem’s target group."
   },
   {
     "stakeholder_id": "SH-048",
@@ -4463,11 +4463,11 @@
       }
     ],
     "level1_cluster_id": 0,
-    "level1_cluster_label": "Policymakers",
-    "level1_reasoning": "Legislative oversight and policy scrutiny.",
+    "level1_cluster_label": "Governance",
+    "level1_reasoning": "Legislative oversight and scrutiny over age-related policies.",
     "level2_cluster_id": 0,
-    "level2_cluster_label": "Governance Framework",
-    "level2_reasoning": "Key actors in policy-making and governance structures."
+    "level2_cluster_label": "Policy and Regulation",
+    "level2_reasoning": "Governance actors establish policies, regulations, and frameworks crucial for the age-friendly ecosystem."
   },
   {
     "stakeholder_id": "SH-050",
@@ -4510,12 +4510,12 @@
     ],
     "related_themes": [],
     "related_theme_clusters": [],
-    "level1_cluster_id": 5,
+    "level1_cluster_id": 4,
     "level1_cluster_label": "Philanthropy",
-    "level1_reasoning": "Supports age-friendly initiatives across districts.",
-    "level2_cluster_id": 0,
-    "level2_cluster_label": "Governance Framework",
-    "level2_reasoning": "Supports policy-driven initiatives and strategic funding for age-friendly initiatives."
+    "level1_reasoning": "Promotes age-friendly culture and supports local initiatives.",
+    "level2_cluster_id": 1,
+    "level2_cluster_label": "Health and Care Services",
+    "level2_reasoning": "Supports health and age-friendly initiatives financially, enabling service provision."
   },
   {
     "stakeholder_id": "SH-052",
@@ -4821,12 +4821,12 @@
         ]
       }
     ],
-    "level1_cluster_id": 3,
-    "level1_cluster_label": "Community Services",
-    "level1_reasoning": "Deliver outreach and health services, collaborate with agencies.",
-    "level2_cluster_id": 2,
-    "level2_cluster_label": "Community Stakeholders",
-    "level2_reasoning": "Provide direct support and engage with end users at the community level."
+    "level1_cluster_id": 5,
+    "level1_cluster_label": "Non-Governmental Organizations",
+    "level1_reasoning": "Deliver community support, outreach, and healthcare services.",
+    "level2_cluster_id": 1,
+    "level2_cluster_label": "Health and Care Services",
+    "level2_reasoning": "NGOs are critical in delivering healthcare services and community support, aligning with service provision."
   },
   {
     "stakeholder_id": "SH-053",
@@ -4848,11 +4848,11 @@
     "related_themes": [],
     "related_theme_clusters": [],
     "level1_cluster_id": 2,
-    "level1_cluster_label": "End Users",
-    "level1_reasoning": "Key workforce in home-based elderly care.",
+    "level1_cluster_label": "Beneficiaries",
+    "level1_reasoning": "Support home-based care for the elderly, targeted by training pilots.",
     "level2_cluster_id": 2,
-    "level2_cluster_label": "Community Stakeholders",
-    "level2_reasoning": "Primary users and recipients of healthcare and policy impacts."
+    "level2_cluster_label": "Stakeholders and End-Users",
+    "level2_reasoning": "Ultimate recipients and stakeholders of age-friendly policies and initiatives, essential for targeted actions."
   },
   {
     "stakeholder_id": "SH-054",
@@ -4980,10 +4980,10 @@
     ],
     "level1_cluster_id": 1,
     "level1_cluster_label": "Healthcare Providers",
-    "level1_reasoning": "Major providers of primary and fee-for-service care.",
+    "level1_reasoning": "Provide majority of primary care services and voucher participation.",
     "level2_cluster_id": 1,
-    "level2_cluster_label": "Service Delivery",
-    "level2_reasoning": "Directly involved in the provision of healthcare services."
+    "level2_cluster_label": "Health and Care Services",
+    "level2_reasoning": "Healthcare and community care providers are integral for delivering direct services to beneficiaries."
   },
   {
     "stakeholder_id": "SH-055",
@@ -5061,12 +5061,12 @@
         ]
       }
     ],
-    "level1_cluster_id": 7,
-    "level1_cluster_label": "Housing",
-    "level1_reasoning": "Operate private residential care homes with variable quality.",
-    "level2_cluster_id": 1,
-    "level2_cluster_label": "Service Delivery",
-    "level2_reasoning": "Involved in providing age-appropriate and support housing services."
+    "level1_cluster_id": 2,
+    "level1_cluster_label": "Beneficiaries",
+    "level1_reasoning": "Operate private RCHEs with variable quality, participate in schemes.",
+    "level2_cluster_id": 2,
+    "level2_cluster_label": "Stakeholders and End-Users",
+    "level2_reasoning": "Ultimate recipients and stakeholders of age-friendly policies and initiatives, essential for targeted actions."
   },
   {
     "stakeholder_id": "SH-057",
@@ -5156,12 +5156,12 @@
         ]
       }
     ],
-    "level1_cluster_id": 3,
-    "level1_cluster_label": "Community Services",
-    "level1_reasoning": "Provide crucial services for aging in place.",
-    "level2_cluster_id": 2,
-    "level2_cluster_label": "Community Stakeholders",
-    "level2_reasoning": "Provide direct support and engage with end users at the community level."
+    "level1_cluster_id": 1,
+    "level1_cluster_label": "Healthcare Providers",
+    "level1_reasoning": "Provide crucial services for ageing in place.",
+    "level2_cluster_id": 1,
+    "level2_cluster_label": "Health and Care Services",
+    "level2_reasoning": "Healthcare and community care providers are integral for delivering direct services to beneficiaries."
   },
   {
     "stakeholder_id": "SH-059",
@@ -5272,11 +5272,11 @@
         ]
       }
     ],
-    "level1_cluster_id": 4,
-    "level1_cluster_label": "Data and Analytics",
-    "level1_reasoning": "Digital health record sharing and continuity.",
+    "level1_cluster_id": 7,
+    "level1_cluster_label": "Technology",
+    "level1_reasoning": "Digital health record sharing and apps enabling continuity.",
     "level2_cluster_id": 0,
-    "level2_cluster_label": "Governance Framework",
-    "level2_reasoning": "Provide data and tools crucial for informed governance and policy-making."
+    "level2_cluster_label": "Policy and Regulation",
+    "level2_reasoning": "Digital health records and systems are supported and guided by regulatory frameworks and policies."
   }
 ]
