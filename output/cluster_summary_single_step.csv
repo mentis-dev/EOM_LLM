@@ -1,0 +1,30 @@
+stakeholder_name,level1_cluster_id,level1_cluster_label,level2_cluster_id,level2_cluster_label
+HKSAR Government,0,Policy Makers,0,Governance and Policy
+Chief Executive (Hong Kong),0,Policy Makers,0,Governance and Policy
+WHO,1,International Bodies,0,Governance and Policy
+Hospital Authority,2,Healthcare Providers,1,Service Delivery
+Food and Health Bureau,0,Policy Makers,0,Governance and Policy
+Social Welfare Department,0,Policy Makers,0,Governance and Policy
+Department of Health,2,Healthcare Providers,1,Service Delivery
+Older adults (50+ in HK),3,Primary Beneficiaries,3,Community and Society
+Family Caregivers,3,Primary Beneficiaries,3,Community and Society
+Elderly centres (DECC/NEC/S/E),4,Community Hubs,2,Community Infrastructure
+Elderly Commission,0,Policy Makers,0,Governance and Policy
+Census and Statistics Department,1,International Bodies,0,Governance and Policy
+Hong Kong Jockey Club Charities Trust,5,Funding Bodies,2,Community Infrastructure
+HKCSS,6,Local NGOs,3,Community and Society
+District Councils,6,Local NGOs,3,Community and Society
+Labour and Welfare Bureau,0,Policy Makers,0,Governance and Policy
+Hong Kong Housing Authority,0,Policy Makers,0,Governance and Policy
+Hong Kong Housing Society,4,Community Hubs,2,Community Infrastructure
+MTR Corporation,7,Transport Operators,3,Community and Society
+Franchised Bus Companies,7,Transport Operators,3,Community and Society
+Taxi Operators,7,Transport Operators,3,Community and Society
+Legislative Council (LegCo),0,Policy Makers,0,Governance and Policy
+Jockey Club Age-friendly City Project (JCAFC),5,Funding Bodies,2,Community Infrastructure
+Non-governmental organizations (NGOs),6,Local NGOs,3,Community and Society
+Foreign domestic helpers (FDHs),3,Primary Beneficiaries,3,Community and Society
+Private healthcare providers,8,Private Sector,1,Service Delivery
+Private RCHE operators,8,Private Sector,1,Service Delivery
+Community care service providers,8,Private Sector,1,Service Delivery
+eHRSS / eHealth,4,Community Hubs,2,Community Infrastructure

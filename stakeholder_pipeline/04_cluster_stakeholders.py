@@ -7,6 +7,7 @@ import json
 import logging
 import os
 import sys
+import time
 from collections import defaultdict
 from dataclasses import dataclass
 from pathlib import Path
@@ -748,9 +749,12 @@ async def main():
         level2_min=args.level2_min,
         level2_max=args.level2_max,
     )
-
+    clustering_start_time = time.perf_counter()
     clustered = await assign_stakeholder_clusters(input_data, config)
-
+    logger.info(
+        "Clustering step completed in %.2f seconds",
+        time.perf_counter() - clustering_start_time,
+    )
     input_filename = Path(args.input).name
     output_filename = input_filename.replace(".json", "_clusters.json")
     save_output(clustered, output_filename, args.output_dir)
